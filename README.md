@@ -27,7 +27,7 @@ React · TypeScript · Cloudflare Workers · D1 · iPhone 단축어
 아이콘과 이름은 따로 정할 수 있습니다. **SpendFlow 설정 → 프로필과 화면 → 홈 화면 아이콘**에서 6가지 디자인 중 하나를 고르고 해당 아이콘으로 페이지를 엽니다. **Safari → 공유 → 홈 화면에 추가**에서 이름을 입력하고 **웹 앱으로 열기**를 켠 뒤 **추가**를 누르세요.
 
 <details>
-<summary>아이콘과 이름 조합 3가지 보기</summary>
+<summary>아이콘과 이름 조합 예시 3가지 보기</summary>
 
 ![블루 카드와 가계부, 지갑과 생활비 노트, 돼지저금통과 차곡차곡](docs/screenshots/iphone-icon-names.png)
 
