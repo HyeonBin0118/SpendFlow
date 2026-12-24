@@ -1,0 +1,13 @@
+{
+  "id": "/desktop/",
+  "name": "가계부",
+  "short_name": "가계부",
+  "lang": "ko",
+  "start_url": "/desktop/",
+  "scope": "/",
+  "display": "standalone",
+  "icons": [
+    { "src": "/touch-1.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "/blue-card-256.png", "sizes": "256x256", "type": "image/png" }
+  ]
+}

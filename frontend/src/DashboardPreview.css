@@ -1,0 +1,55 @@
+.dashboard-preview {
+	position: sticky;
+	top: var(--safe-top);
+	z-index: 2;
+	padding: 6px 0 10px;
+	background: var(--surface);
+}
+.preview-caption {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	font-size: 13px;
+	gap: 6px;
+	padding: 4px 2px 9px;
+}
+.preview-caption span {
+	color: var(--muted);
+	font-size: 12px;
+}
+.preview-viewport {
+	height: clamp(168px, 31svh, 360px);
+	scrollbar-width: thin;
+	overflow: auto;
+	overflow-anchor: none;
+	background: var(--background);
+	border-radius: 14px;
+	border: 1px solid var(--border);
+	padding: 0;
+	touch-action: pan-y;
+}
+.preview-viewport > div {
+	pointer-events: none;
+	user-select: none;
+}
+.preview-viewport .dashboard-layout {
+	padding-block: 6px;
+}
+.preview-viewport .preview-focus {
+	outline: 3px solid var(--accent-text);
+	outline-offset: -3px;
+}
+.preview-viewport .primary-card.preview-focus {
+	outline-color: var(--on-accent);
+}
+.preview-viewport .preview-message {
+	padding: 20px;
+	color: var(--muted);
+	text-align: center;
+}
+@media (max-height: 520px) {
+	.dashboard-preview {
+		position: relative;
+		top: auto;
+	}
+}

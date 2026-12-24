@@ -1,0 +1,3 @@
+-- Migration number: 0004 	 2026-12-14T14:55:34.123Z
+ALTER TABLE transactions
+ADD COLUMN memo TEXT NOT NULL DEFAULT '';

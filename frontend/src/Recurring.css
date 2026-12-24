@@ -1,0 +1,224 @@
+.rec-icon {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	flex: none;
+	width: var(--size, 18px);
+	height: var(--size, 18px);
+	border-radius: 23%;
+	font:
+		normal 800 var(--size, 18px)/1 Arial,
+		sans-serif;
+	letter-spacing: 0;
+}
+.rec-insurance {
+	background: #fff url('./assets/insurance-heart.png') 46% 53% / 148% auto no-repeat;
+}
+.rec-brand {
+	font-size: calc(var(--size, 18px) * 0.72);
+	color: #fff;
+}
+.rec-card {
+	position: relative;
+	height: calc(var(--size, 18px) * 0.76);
+	border-radius: 18%;
+}
+.rec-card:before,
+.rec-card:after {
+	content: '';
+	position: absolute;
+	top: 22%;
+	width: 100%;
+	height: 20%;
+	background: #11255299;
+}
+.rec-card:after {
+	width: 28%;
+	left: 12%;
+	top: 61%;
+	background: #fff4c4;
+}
+.rec-date {
+	position: relative;
+	font-variant-numeric: tabular-nums;
+}
+.day-mark {
+	--size: clamp(10px, 3.65cqi, 14px);
+	position: absolute;
+	left: calc(100% + 2px);
+	top: 50%;
+	transform: translateY(-50%);
+	display: flex;
+	align-items: center;
+}
+.day-mark b {
+	border-radius: 50%;
+	background: var(--accent);
+	color: white;
+	width: var(--size);
+	font: 700 9px/var(--size) Arial;
+	text-align: center;
+}
+@container (max-width:310px) {
+	.rec-date:has(.day-mark) {
+		transform: translateX(-2px);
+	}
+}
+.rec-legend,
+.rec-detail {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-evenly;
+	gap: 12px;
+	margin-top: 12px;
+	padding-top: 16px;
+	border-top: 1px solid var(--border);
+	font-size: 13px;
+	font-weight: 600;
+}
+.rec-detail {
+	flex-direction: column;
+	padding: 14px;
+	border: 0;
+	background: var(--background);
+	border-radius: 12px;
+}
+.rec-legend > span,
+.rec-detail > span,
+.rec-preview,
+.rec-row {
+	display: flex;
+	align-items: center;
+	gap: 7px;
+	overflow-wrap: anywhere;
+	max-width: 100%;
+}
+.rec-detail small,
+.rec-row small {
+	margin-left: auto;
+	color: var(--muted);
+	white-space: nowrap;
+}
+.rec-settings fieldset {
+	border: none;
+	margin: 0;
+	padding: 0;
+	min-width: 0;
+	display: grid;
+	gap: 14px;
+	font-size: 14px;
+}
+.rec-settings .save-button,
+.rec-settings fieldset,
+.rec-preview {
+	margin-top: 12px;
+}
+.rec-settings .rec-row,
+.rec-actions button:not(.save-button),
+.rec-options button,
+.rec-photo,
+.rec-settings input,
+.rec-settings select {
+	background: var(--background);
+	color: var(--text);
+	border: 1px solid var(--border);
+	border-radius: 10px;
+	min-height: 44px;
+	padding: 8px;
+	cursor: pointer;
+}
+.rec-settings .rec-row {
+	width: 100%;
+	margin-top: 8px;
+	font-size: 13px;
+	white-space: nowrap;
+}
+.rec-row span:nth-child(2) {
+	white-space: normal;
+	text-align: left;
+}
+.rec-preview {
+	--size: 32px;
+	font-weight: bold;
+	font-size: 16px;
+}
+.rec-options {
+	display: grid;
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+	gap: 5px;
+}
+.rec-options button {
+	--size: 22px;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	gap: 6px;
+	font-size: 11px;
+	padding: 5px 1px;
+	min-height: 65px;
+	word-break: keep-all;
+	overflow-wrap: anywhere;
+}
+.rec-options button[aria-pressed='true'] {
+	border-color: var(--accent);
+	box-shadow: inset 0 0 0 1px var(--accent);
+}
+.rec-fields {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 8px;
+	align-items: end;
+}
+.rec-fields label {
+	min-width: 0;
+}
+.rec-settings input,
+.rec-settings select {
+	width: 100%;
+	font-size: 16px;
+	display: block;
+	margin-top: 6px;
+}
+.rec-photo {
+	position: relative;
+	display: grid;
+	place-items: center;
+	overflow: hidden;
+}
+.rec-photo input {
+	position: absolute;
+	inset: 0;
+	opacity: 0;
+	margin: 0;
+}
+.rec-photo:focus-within {
+	outline: 2px solid var(--accent);
+}
+.rec-actions {
+	display: flex;
+	gap: 8px;
+}
+.rec-actions button {
+	flex: 1;
+	margin: 0 !important;
+}
+.rec-settings [role='status'] {
+	font-size: 13px;
+	margin-top: 8px;
+}
+
+.rec-settings .save-button {
+	border: 0;
+	border-radius: 10px;
+	min-height: 44px;
+	width: 100%;
+	cursor: pointer;
+	font-weight: 700;
+}
+.rec-actions .save-button {
+	width: auto;
+}
+.rec-brand {
+	white-space: nowrap;
+}
