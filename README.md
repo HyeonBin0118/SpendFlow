@@ -8,13 +8,29 @@
 
 React · TypeScript · Cloudflare Workers · D1 · iPhone 단축어
 
-[설치부터 첫 로그인까지](docs/SETUP.md)　·　[아이폰 자동화와 사용법](docs/GUIDE.md)　·　[소비 분석 화면](docs/screenshots/reports.png)
+[설치부터 첫 로그인까지](docs/SETUP.md)　·　[아이폰 홈 화면과 단축어](docs/GUIDE.md)　·　[소비 분석 화면](docs/screenshots/reports.png)
 
 </div>
 
-![PC 대시보드에서 월간 소비, 예산 사용률, 달력과 카테고리별 지출을 확인하는 화면](docs/screenshots/desktop.png)
+![PC 웹과 아이폰에서 같은 계정의 월간 소비 640,400원을 함께 확인하는 화면](docs/screenshots/shared-ledger.png)
 
 > 화면은 실제 앱을 가상 거래 데이터로 실행해 촬영했습니다. 각 설치자는 자신의 Cloudflare 계정에 앱과 DB를 만들고, 그 안에서 SpendFlow 아이디를 만듭니다. 설치본끼리 로그인 정보나 거래를 공유하지 않습니다.
+
+## 📲 홈 화면에서 앱처럼 열기
+
+Safari에서 한 번만 추가하면, 다음부터는 아이폰 홈 화면의 **가계부** 아이콘을 눌러 주소창 없이 열 수 있습니다. 앱스토어 설치는 필요 없습니다.
+
+![SpendFlow에서 아이콘을 선택하고 Safari 공유 메뉴에서 홈 화면에 추가한 뒤 웹 앱으로 여는 3단계 안내 그림](docs/screenshots/iphone-install.png)
+
+**설정 → 프로필과 화면 → 홈 화면 아이콘**에서 6가지 디자인 중 하나를 고르세요. 선택한 아이콘으로 열린 페이지에서 **공유 → 홈 화면에 추가 → 웹 앱으로 열기 → 추가**를 선택합니다.
+
+[아이콘 변경 방법과 Safari 메뉴 찾기](docs/GUIDE.md) · [PC 대시보드 크게 보기](docs/screenshots/desktop.png)
+
+## ☁️ PC와 아이폰의 기록을 무료로 연동하기
+
+**같은 서버 주소와 같은 SpendFlow 아이디**를 쓰면 두 기기가 하나의 가계부를 읽고 씁니다. 아이폰에서 저장한 점심값을 PC에서 확인하거나, PC에서 입력한 메모를 아이폰에서 다시 볼 수 있습니다. 이미 열어 둔 화면은 월 선택 옆의 **↻ 새로고침**을 눌러 주세요.
+
+Cloudflare 무료 플랜의 사용 한도 안에서는 **별도의 동기화 요금이나 구독료가 없습니다.** 인터넷 연결이 필요하며, 무료 한도를 넘으면 요청이 제한될 수 있습니다. [무료 사용 조건과 연동 확인 방법](docs/GUIDE.md#sync)
 
 ## 왜 만들었나요?
 
